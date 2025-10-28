@@ -1,0 +1,1 @@
+A simple program, “The Oracle,” that behaves like an AI system by identifying patterns in a sequence of numbers. Focuses on designing logical steps and strategies to “mimic intelligence” without needing formal AI knowledge. 
